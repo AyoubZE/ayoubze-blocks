@@ -1,0 +1,16 @@
+/* Force RTL direction + right-align for RTL languages inside ABW widgets */
+.azb-wrap[dir="rtl"],
+.azb-wrap[dir="rtl"] * {
+  direction: rtl !important;
+  text-align: right !important;
+}
+
+.azb-wrap[dir="rtl"] .azb-row {
+  flex-direction: row-reverse;
+}
+
+/* LTR reset */
+.azb-wrap[dir="ltr"],
+.azb-wrap[dir="ltr"] * {
+  direction: ltr;
+}
