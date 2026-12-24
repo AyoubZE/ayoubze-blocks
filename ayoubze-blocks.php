@@ -5,6 +5,11 @@
  * Version: 1.2.0
  * Author: Ayoub Zeineddin
  * Author URI: https://ayoubze.xyz
+ * License: GPL v2 or later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
+ *
+ * Copyright (C) 2026 Ayoub Zeineddin
+ * SPDX-License-Identifier: GPL-2.0-or-later
  */
 
 if (!defined('ABSPATH')) exit;

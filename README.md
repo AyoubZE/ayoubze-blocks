@@ -75,4 +75,8 @@ Each CPT comes with specialized meta boxes for details like **Event Dates**, **R
 
 ## 📄 License
 
-© 2026 Ayoub Zeineddin. All rights reserved.
+Copyright © 2026 Ayoub Zeineddin.
+
+AyoubZE Blocks is free and open-source software licensed under the GNU General Public License, version 2 or (at your option) any later version (GPL-2.0-or-later). See [LICENSE](LICENSE) for the full license text.
+
+Bug reports and contributions are welcome via GitHub Issues and Pull Requests.
